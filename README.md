@@ -7,6 +7,6 @@ I do data Analisys and simulationg stuff for enyoymend
 
 Fun facts :
 
-I love network Analysis .
+I love network Analysis  and functional programming .
 
 
